@@ -80,6 +80,15 @@ Selected Training and Workshops
 * Introduction to Research Data Science, The Alan Turing Institute, February 2023
 * Building Transformer-Based NLP Applications and Fundamentals of Deep Learning, NVIDIA Deep Learning Institute, March 2023
 
+Technical Skills
+======
+* Programming: Python, Java, C/C++, SQL, HTML, CSS, XML, Matlab.
+* Research and machine learning: natural language processing, programming language processing, pre-trained language and code models, lexical retrieval, dense and multi-vector embeddings, source code similarity and plagiarism detection, classification, adapters and parameter-efficient fine-tuning.
+* Software development: Python package and command-line tool development, Git, GitHub Actions, pytest, PyPI publishing.
+* Tools and platforms: PyTorch, Hugging Face, Gradio, LaTeX, SQL Workbench, Oracle JDeveloper, TOAD, SQLite.
+* Teaching and e-learning: Moodle, Blackboard, Schoology.
+* Telecommunications and service management: TABS, Comptel, Ericsson EMA, Siebel, Ericsson EOM, SOAP UI.
+
 Memberships and Affiliations
 ======
 * ACM Professional Membership, December 2023 -- December 2026

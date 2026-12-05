@@ -16,6 +16,7 @@ Education
 * **PhD in Computer Science**, University of Warwick, 2023 -- present
   * Supervisor: Prof. Mike Joy
   * Research topic: leveraging pre-trained code models for source code plagiarism detection and classification
+  * Thesis submitted. Viva scheduled for 15 December 2026.
 * **MSc in Computer Science**, University of Warwick, 2021 -- 2022
 * **MSc in Computer Engineering**, Kuwait University, 2014 -- 2016
 * **BSc in Computer Engineering**, Kuwait University, 2009 -- 2013
@@ -81,10 +82,10 @@ Selected Training and Workshops
 
 Memberships and Affiliations
 ======
-* ACM Professional Membership, December 2023 -- present
-* Kuwait Society of Engineers, 2013 -- present
-* Kuwait Coventry Society, 2021 -- present
-* Warwick Saudi Society, 2023 -- present
+* ACM Professional Membership, December 2023 -- December 2026
+* Kuwait Society of Engineers, 2013 -- 2021
+* Kuwait Coventry Society, 2021 -- 2022
+* Warwick Saudi Society, 2023 -- 2025
 
 Teaching
 ======
